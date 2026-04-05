@@ -1,0 +1,154 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "30a2bf36-173f-4f79-a692-1fa60cea0ff7": {
+          "type": "custom_text",
+          "settings": {
+            "title": "",
+            "image": "shopify://shop_images/Group_1.png",
+            "image_max": "350px",
+            "description": "<p>Got The Look has been at the forefront of the fashion scene, driven by a relentless passion for making style accessible to everyone.</p>",
+            "width": "25%",
+            "order_first": false,
+            "open_default": false
+          }
+        },
+        "76e12bfd-092c-4b92-80e6-1f9cf076744c": {
+          "type": "spacing",
+          "settings": {
+            "width": "16%"
+          }
+        },
+        "2ba0f40a-3906-445c-ae42-ae39058a4052": {
+          "type": "menu",
+          "settings": {
+            "menu": "footer-menu",
+            "title": "COMPANY",
+            "width": "25%",
+            "order_first": false,
+            "open_default": true
+          }
+        },
+        "8bcd4d1f-71e0-4d8d-94b3-6c18aac06a84": {
+          "type": "our_store",
+          "settings": {
+            "title": "CONTACT INFORMATION",
+            "description": "",
+            "show_email": true,
+            "show_phone": true,
+            "show_socials_link": true,
+            "width": "25%",
+            "order_first": false,
+            "open_default": false
+          }
+        }
+      },
+      "block_order": [
+        "30a2bf36-173f-4f79-a692-1fa60cea0ff7",
+        "76e12bfd-092c-4b92-80e6-1f9cf076744c",
+        "2ba0f40a-3906-445c-ae42-ae39058a4052",
+        "8bcd4d1f-71e0-4d8d-94b3-6c18aac06a84"
+      ],
+      "custom_css": [
+        "{font-size: 16px;}"
+      ],
+      "settings": {
+        "design": "footer-2",
+        "container": "container",
+        "bordered": true,
+        "copyright": "© GotTheLook 2026",
+        "show_country_selector": false,
+        "show_currency_selector": false,
+        "show_language_selector": false,
+        "show_social_links": false,
+        "enable_follow_on_shop": false,
+        "show_payment_icons": true,
+        "payment_icons_width": 300
+      }
+    },
+    "mobile-sticky-bar": {
+      "type": "mobile-sticky-bar",
+      "settings": {
+        "show_mobile_sticky": true,
+        "show_home_icon": true,
+        "show_collection_icon": true,
+        "show_cart_icon": true,
+        "show_search_icon": true,
+        "show_account_icon": false,
+        "show_wishlist_icon": false
+      }
+    },
+    "newsletter-popup": {
+      "type": "newsletter-popup",
+      "settings": {
+        "enable": true,
+        "delay": 5,
+        "heading": "Get 15% Off",
+        "subheading": "Sign up for exclusive deals, new arrivals, and spring must-haves delivered to your inbox.",
+        "discount_code": "SPRING15",
+        "button_text": "UNLOCK MY DISCOUNT",
+        "placeholder_text": "Enter your email",
+        "success_message": "Check your inbox for your exclusive discount code.",
+        "bg_color": "#ffffff",
+        "text_color": "#1a1a1a",
+        "accent_color": "#f938b0"
+      }
+    },
+    "age-verifier-popup": {
+      "type": "age-verifier-popup",
+      "blocks": {
+        "block-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Confirm your age"
+          }
+        },
+        "block-2": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Are you 18 years old or older?</p>"
+          }
+        },
+        "block-3": {
+          "type": "buttons",
+          "settings": {
+            "decline_button": "No, I'm not",
+            "approve_button": "Yes, I am"
+          }
+        }
+      },
+      "block_order": [
+        "block-1",
+        "block-2",
+        "block-3"
+      ],
+      "settings": {
+        "design_mode": false,
+        "enable": false,
+        "bg_blur": true,
+        "decline_heading": "Come back when you're older",
+        "decline_content": "<p>Sorry, the content of this store can't be seen by a younger audience. Come back when you're older.</p>",
+        "return_button": "Oops, I entered incorrectly"
+      }
+    }
+  },
+  "order": [
+    "footer",
+    "mobile-sticky-bar",
+    "newsletter-popup",
+    "age-verifier-popup"
+  ]
+}

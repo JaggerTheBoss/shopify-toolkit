@@ -1,0 +1,410 @@
+{% liquid
+  assign show_popup = section.settings.enable
+  assign delay = section.settings.delay
+  assign bg_color = section.settings.bg_color
+  assign text_color = section.settings.text_color
+  assign accent_color = section.settings.accent_color
+  assign heading = section.settings.heading
+  assign subheading = section.settings.subheading
+  assign discount_code = section.settings.discount_code
+  assign button_text = section.settings.button_text
+  assign placeholder_text = section.settings.placeholder_text
+  assign success_message = section.settings.success_message
+%}
+
+{% if show_popup %}
+<style>
+  .gtl-popup-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+  }
+  .gtl-popup-overlay.is-active {
+    display: flex;
+  }
+  .gtl-popup {
+    background: {{ bg_color }};
+    color: {{ text_color }};
+    max-width: 440px;
+    width: 92%;
+    border-radius: 0;
+    position: relative;
+    text-align: center;
+    padding: 40px 30px;
+    animation: gtlPopupSlideUp 0.4s ease;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  }
+  @keyframes gtlPopupSlideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .gtl-popup__close {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: {{ text_color }};
+    padding: 4px 8px;
+    line-height: 1;
+    opacity: 0.6;
+    transition: opacity 0.2s;
+  }
+  .gtl-popup__close:hover {
+    opacity: 1;
+  }
+  .gtl-popup__icon {
+    font-size: 36px;
+    margin-bottom: 10px;
+  }
+  .gtl-popup__heading {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin: 0 0 6px;
+    line-height: 1.2;
+  }
+  .gtl-popup__subheading {
+    font-size: 14px;
+    margin: 0 0 20px;
+    opacity: 0.8;
+    line-height: 1.5;
+  }
+  .gtl-popup__discount {
+    display: inline-block;
+    background: {{ accent_color }};
+    color: #fff;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    padding: 10px 28px;
+    margin-bottom: 20px;
+  }
+  .gtl-popup__form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+  .gtl-popup__input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    text-align: center;
+    letter-spacing: 1px;
+    outline: none;
+    transition: border-color 0.2s;
+    background: #fff;
+    color: #333;
+  }
+  .gtl-popup__input:focus {
+    border-color: {{ accent_color }};
+  }
+  .gtl-popup__input::placeholder {
+    color: #999;
+  }
+  .gtl-popup__button {
+    width: 100%;
+    padding: 14px;
+    background: {{ accent_color }};
+    color: #fff;
+    border: none;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: opacity 0.2s;
+  }
+  .gtl-popup__button:hover {
+    opacity: 0.9;
+  }
+  .gtl-popup__no-thanks {
+    margin-top: 14px;
+    font-size: 12px;
+    opacity: 0.5;
+    cursor: pointer;
+    text-decoration: underline;
+    background: none;
+    border: none;
+    color: {{ text_color }};
+  }
+  .gtl-popup__no-thanks:hover {
+    opacity: 0.8;
+  }
+  .gtl-popup__success {
+    display: none;
+    text-align: center;
+  }
+  .gtl-popup__success.is-active {
+    display: block;
+  }
+  .gtl-popup__success h3 {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 0 0 10px;
+  }
+  .gtl-popup__success p {
+    font-size: 14px;
+    opacity: 0.8;
+    margin: 0 0 16px;
+  }
+  .gtl-popup__success .gtl-popup__discount {
+    font-size: 22px;
+  }
+  .gtl-popup__form-wrap.is-hidden {
+    display: none;
+  }
+  .gtl-popup__fine-print {
+    font-size: 10px;
+    opacity: 0.4;
+    margin-top: 10px;
+  }
+  @media (max-width: 767px) {
+    .gtl-popup {
+      padding: 32px 20px;
+      max-width: 360px;
+    }
+    .gtl-popup__heading {
+      font-size: 22px;
+      letter-spacing: 2px;
+    }
+    .gtl-popup__discount {
+      font-size: 24px;
+      padding: 8px 22px;
+    }
+  }
+</style>
+
+<div class="gtl-popup-overlay" id="gtl-newsletter-popup">
+  <div class="gtl-popup">
+    <button class="gtl-popup__close" id="gtl-popup-close" aria-label="Close popup">&times;</button>
+
+    <div class="gtl-popup__form-wrap" id="gtl-popup-form-wrap">
+      <div class="gtl-popup__icon">🌸</div>
+      <h2 class="gtl-popup__heading">{{ heading }}</h2>
+      <p class="gtl-popup__subheading">{{ subheading }}</p>
+
+      {% if discount_code != blank %}
+        <div class="gtl-popup__discount">{{ discount_code }}</div>
+      {% endif %}
+
+      {% form 'customer', id: 'gtl-popup-newsletter' %}
+        <div class="gtl-popup__form">
+          <input type="hidden" name="contact[tags]" value="newsletter,popup">
+          <input
+            type="email"
+            name="contact[email]"
+            class="gtl-popup__input"
+            placeholder="{{ placeholder_text }}"
+            required
+            autocomplete="email"
+          >
+          <button type="submit" class="gtl-popup__button">{{ button_text }}</button>
+        </div>
+      {% endform %}
+
+      <button class="gtl-popup__no-thanks" id="gtl-popup-dismiss">No thanks, I'll pay full price</button>
+      <p class="gtl-popup__fine-print">Unsubscribe anytime. We respect your privacy.</p>
+    </div>
+
+    <div class="gtl-popup__success" id="gtl-popup-success">
+      <div class="gtl-popup__icon">🎉</div>
+      <h3>You're In!</h3>
+      <p>{{ success_message }}</p>
+      {% if discount_code != blank %}
+        <div class="gtl-popup__discount">{{ discount_code }}</div>
+        <p class="gtl-popup__fine-print">Code has been copied to your clipboard</p>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    var POPUP_DELAY = {{ delay }}000;
+    var COOKIE_NAME = 'gtl_popup_dismissed';
+    var COOKIE_DAYS = 7;
+    var discountCode = {{ discount_code | json }};
+
+    function getCookie(name) {
+      var match = document.cookie.match(new RegExp('(^| )' + name + '=([^;]+)'));
+      return match ? match[2] : null;
+    }
+
+    function setCookie(name, value, days) {
+      var d = new Date();
+      d.setTime(d.getTime() + (days * 24 * 60 * 60 * 1000));
+      document.cookie = name + '=' + value + ';expires=' + d.toUTCString() + ';path=/;SameSite=Lax';
+    }
+
+    function showPopup() {
+      var overlay = document.getElementById('gtl-newsletter-popup');
+      if (overlay) overlay.classList.add('is-active');
+    }
+
+    function hidePopup() {
+      var overlay = document.getElementById('gtl-newsletter-popup');
+      if (overlay) overlay.classList.remove('is-active');
+      setCookie(COOKIE_NAME, '1', COOKIE_DAYS);
+    }
+
+    function init() {
+      if (getCookie(COOKIE_NAME)) return;
+      if (Shopify && Shopify.designMode) {
+        showPopup();
+        return;
+      }
+
+      setTimeout(showPopup, POPUP_DELAY);
+
+      document.getElementById('gtl-popup-close').addEventListener('click', hidePopup);
+      document.getElementById('gtl-popup-dismiss').addEventListener('click', hidePopup);
+
+      document.getElementById('gtl-newsletter-popup').addEventListener('click', function(e) {
+        if (e.target === this) hidePopup();
+      });
+
+      var form = document.getElementById('gtl-popup-newsletter');
+      if (form) {
+        form.addEventListener('submit', function(e) {
+          e.preventDefault();
+          var email = form.querySelector('input[type="email"]').value;
+          if (!email) return;
+
+          var formData = new FormData(form);
+          fetch('/contact', {
+            method: 'POST',
+            body: formData,
+            headers: { 'Accept': 'application/json' }
+          }).then(function() {
+            document.getElementById('gtl-popup-form-wrap').classList.add('is-hidden');
+            document.getElementById('gtl-popup-success').classList.add('is-active');
+            setCookie(COOKIE_NAME, '1', 30);
+
+            if (discountCode && navigator.clipboard) {
+              navigator.clipboard.writeText(discountCode).catch(function() {});
+            }
+
+            setTimeout(hidePopup, 4000);
+          }).catch(function() {
+            document.getElementById('gtl-popup-form-wrap').classList.add('is-hidden');
+            document.getElementById('gtl-popup-success').classList.add('is-active');
+            setCookie(COOKIE_NAME, '1', 30);
+            setTimeout(hidePopup, 4000);
+          });
+        });
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  })();
+</script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Newsletter Popup",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "enable",
+      "label": "Enable popup",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "delay",
+      "label": "Delay (seconds)",
+      "default": 5,
+      "min": 2,
+      "max": 30,
+      "step": 1,
+      "unit": "s"
+    },
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Get 15% Off"
+    },
+    {
+      "type": "textarea",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Sign up for exclusive deals, new arrivals, and spring must-haves delivered to your inbox."
+    },
+    {
+      "type": "text",
+      "id": "discount_code",
+      "label": "Discount code to display",
+      "default": "SPRING15",
+      "info": "Leave blank to hide discount badge"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button text",
+      "default": "UNLOCK MY DISCOUNT"
+    },
+    {
+      "type": "text",
+      "id": "placeholder_text",
+      "label": "Email placeholder",
+      "default": "Enter your email"
+    },
+    {
+      "type": "textarea",
+      "id": "success_message",
+      "label": "Success message",
+      "default": "Check your inbox for your exclusive discount code."
+    },
+    {
+      "type": "header",
+      "content": "Design"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#1a1a1a"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent/button color",
+      "default": "#f938b0"
+    }
+  ]
+}
+{% endschema %}

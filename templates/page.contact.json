@@ -1,0 +1,299 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "53f0e328-f6fa-42e6-bcb0-c33c349d5c88": {
+      "type": "image-with-text-2",
+      "custom_css": [
+        "h1 {font-size: 45px; color: #fff; letter-spacing: 0px;}"
+      ],
+      "settings": {
+        "container": "w-full",
+        "hero_size": "small",
+        "show_overlay": false,
+        "image": "shopify://shop_images/Mask_group_2.png",
+        "bg_position": "center",
+        "image_link": "",
+        "parallax": false,
+        "content_in_container": false,
+        "content_position": "center middle",
+        "text_alignment": "center",
+        "text_size": "large",
+        "text_color": "white",
+        "title": "<h1>CONTACT US</h1>",
+        "subtitle": "",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "m-button--primary",
+        "button_size": "",
+        "text_alignment_mobile": "center",
+        "use_content_above": false,
+        "custom_class": "",
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true
+      }
+    },
+    "main": {
+      "type": "page-contact",
+      "disabled": true,
+      "settings": {
+        "container": "container"
+      }
+    },
+    "ae6b5465-59f4-4512-af37-e1ad679b5797": {
+      "type": "custom-content",
+      "blocks": {
+        "template--16358269616288__ae6b5465-59f4-4512-af37-e1ad679b5797-image-1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/close-up-glamorous-brunette-black-peignoir-lies-poses-camera_2.jpg",
+            "link": "",
+            "width": "100%",
+            "alignment": "center",
+            "block_custom_class": "",
+            "animations": "inherit"
+          }
+        }
+      },
+      "block_order": [
+        "template--16358269616288__ae6b5465-59f4-4512-af37-e1ad679b5797-image-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "",
+        "heading_size": "h3",
+        "subheading": "",
+        "description": "",
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "background_color": "",
+        "gap": 30,
+        "use_scroll_mobile": false,
+        "gap_mobile": 16,
+        "padding_top": 0,
+        "padding_bottom": 50,
+        "custom_class": ""
+      }
+    },
+    "contact-form": {
+      "type": "contact-form",
+      "blocks": {
+        "text-block-1": {
+          "type": "textblock",
+          "settings": {
+            "title": "PHONE",
+            "content": "<p>215-309-4705</p>"
+          }
+        },
+        "text-block-2": {
+          "type": "textblock",
+          "settings": {
+            "title": "MAIL",
+            "content": "<p>customersupport@gotthelook.com.</p>"
+          }
+        },
+        "text-block-3": {
+          "type": "socialmedia",
+          "settings": {
+            "title": "SOCIAL MEDIA"
+          }
+        },
+        "text-block-4": {
+          "type": "textblock",
+          "settings": {
+            "title": "WE'RE OPEN",
+            "content": "<p>Our Store Has Re-opened For Shopping, Exchanges</p><p>Monday-Friday 10am- 5pm.  </p>"
+          }
+        }
+      },
+      "block_order": [
+        "text-block-1",
+        "text-block-2",
+        "text-block-3",
+        "text-block-4"
+      ],
+      "settings": {
+        "container": "container",
+        "title": "WE WOULD LOVE TO HEAR FROM YOU.",
+        "description": "<p>If you’ve got great products your making or looking to work with us then drop us a line.</p>",
+        "show_name": true,
+        "show_phone": false,
+        "show_signup_email": true,
+        "animations": "inherit"
+      }
+    },
+    "d72063ea-5f5b-422b-aadd-68b2a2c1814b": {
+      "type": "icon-box",
+      "blocks": {
+        "template--16358269616288__d72063ea-5f5b-422b-aadd-68b2a2c1814b-iconbox-1": {
+          "type": "iconbox",
+          "settings": {
+            "image_by_url": "",
+            "title": "EASTON RD | WYNCOTE",
+            "description": "<p>1000 Easton Rd, Wyncote, PA 19095</p><p>(215) 309-4714</p>",
+            "link": "",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "m-button--link",
+            "button_size": ""
+          }
+        },
+        "template--16358269616288__d72063ea-5f5b-422b-aadd-68b2a2c1814b-iconbox-2": {
+          "type": "iconbox",
+          "settings": {
+            "image_by_url": "",
+            "title": "FOX ST | PHILADELPHIA",
+            "description": "<p>2800 Fox St | Philadelphia, PA 19132</p><p>(215) 226-4400</p>",
+            "link": "",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "m-button--link",
+            "button_size": ""
+          }
+        },
+        "template--16358269616288__d72063ea-5f5b-422b-aadd-68b2a2c1814b-iconbox-3": {
+          "type": "iconbox",
+          "settings": {
+            "image_by_url": "",
+            "title": "ADAMS AVE | PHILADELPHIA",
+            "description": "<p>825 Adams Ave| Philadelphia, PA 19124</p><p>(215) 904-7055</p>",
+            "link": "",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "m-button--link",
+            "button_size": ""
+          }
+        },
+        "f05d4488-acf5-4d5d-b7c9-c31cd6b562b8": {
+          "type": "iconbox",
+          "settings": {
+            "image_by_url": "",
+            "title": "52ND ST | PHILADELPHIA",
+            "description": "<p><strong> </strong>N 52nd St | Philadelphia, PA 19131</p><p>(215) 877-7788</p>",
+            "link": "",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "m-button--link",
+            "button_size": ""
+          }
+        },
+        "45ff13a7-648d-4883-9788-8502c210efe2": {
+          "type": "iconbox",
+          "settings": {
+            "image_by_url": "",
+            "title": "CHESTNUT ST | PHILADELPHIA",
+            "description": "<p>Eternity Fashion | 1522 Chestnut St | Philadelphia, PA 19102</p><p>(215) 567-5571</p>",
+            "link": "",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "m-button--link",
+            "button_size": ""
+          }
+        },
+        "329f8e8c-4493-4f25-8e1c-8aa2a867dbaf": {
+          "type": "iconbox",
+          "settings": {
+            "image_by_url": "",
+            "title": "WALNUT ST | PHILADELPHIA",
+            "description": "<p>Eternity Fashion | 1702 Walnut St | Philadelphia, PA 19103 </p>",
+            "link": "",
+            "button_label": "",
+            "button_link": "",
+            "button_style": "m-button--link",
+            "button_size": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--16358269616288__d72063ea-5f5b-422b-aadd-68b2a2c1814b-iconbox-1",
+        "template--16358269616288__d72063ea-5f5b-422b-aadd-68b2a2c1814b-iconbox-2",
+        "template--16358269616288__d72063ea-5f5b-422b-aadd-68b2a2c1814b-iconbox-3",
+        "f05d4488-acf5-4d5d-b7c9-c31cd6b562b8",
+        "45ff13a7-648d-4883-9788-8502c210efe2",
+        "329f8e8c-4493-4f25-8e1c-8aa2a867dbaf"
+      ],
+      "custom_css": [
+        "h2 {font-size: 45px; letter-spacing: 0px;}"
+      ],
+      "settings": {
+        "heading": "LOCATIONS",
+        "heading_size": "h2",
+        "subheading": "",
+        "description": "Visit us at any of our Store Locations",
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "background_color": "rgba(0,0,0,0)",
+        "item_per_row": 2,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "card_style": "vertical",
+        "image_max_width": "0",
+        "content_alignment": "center",
+        "hover_effect": "scaling-up",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": true,
+        "use_grid_column_mb": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "custom_class": "",
+        "animations": "inherit"
+      }
+    },
+    "maps": {
+      "type": "maps",
+      "blocks": {
+        "4c13be63-4a68-49cb-a4c2-793e463d1176": {
+          "type": "text",
+          "settings": {
+            "text": "<p>620 King Street West<br/>Toronto, ON M5V 1M7, Canada</p><p>Mon - Fri, 8:30am - 10:30pm<br/>Saturday, 8:30am - 10:30pm<br/>Sunday, 8:30am - 10:30pm</p>"
+          }
+        }
+      },
+      "block_order": [
+        "4c13be63-4a68-49cb-a4c2-793e463d1176"
+      ],
+      "disabled": true,
+      "settings": {
+        "container": "container",
+        "map_height": "large",
+        "textx": "40.6700",
+        "texty": "-73.9400",
+        "zoom": "11",
+        "text2": "New York",
+        "content_position": "middle-left",
+        "text_alignment": "left",
+        "use_content_in_container": false,
+        "animations": "inherit"
+      }
+    },
+    "f7d8795a-dab0-47e0-9796-6dbe1f1122a9": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "{margin-bottom: -60px;}"
+      ],
+      "settings": {
+        "custom_liquid": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3052.703512153555!2d-75.17360271095679!3d40.082025102456775!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c6ba1ce467ecff%3A0xe73c9022b729d2d6!2s1000%20S%20Easton%20Rd%2C%20Wyncote%2C%20PA%2019095%2C%20USA!5e0!3m2!1sen!2s!4v1704207433727!5m2!1sen!2s\" width=\"1920\" height=\"600\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>",
+        "custom_class": ""
+      }
+    }
+  },
+  "order": [
+    "53f0e328-f6fa-42e6-bcb0-c33c349d5c88",
+    "main",
+    "ae6b5465-59f4-4512-af37-e1ad679b5797",
+    "contact-form",
+    "d72063ea-5f5b-422b-aadd-68b2a2c1814b",
+    "maps",
+    "f7d8795a-dab0-47e0-9796-6dbe1f1122a9"
+  ]
+}

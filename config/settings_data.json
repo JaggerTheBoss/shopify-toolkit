@@ -1,0 +1,207 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "current": {
+    "favicon": "shopify://shop_images/favicon.png",
+    "show_scroll_top_button": true,
+    "container_width": 1280,
+    "loading_design_mode": false,
+    "loading_color": "#f938b0",
+    "animations": "none",
+    "spacing_sections": 10,
+    "spacing_sections_mobile": 10,
+    "color_primary": "#000000",
+    "color_field_bg": "#f8f8f8",
+    "color_body_text": "#000000",
+    "color_heading_text": "#000000",
+    "color_sub_text": "#666666",
+    "color_btn_bg": "#000000",
+    "color_btn_text": "#ffffff",
+    "color_btn_secondary_text": "#000000",
+    "color_btn_bg_hover": "#000000",
+    "prod_sale_price_color": "#f938b0",
+    "color_annoucement_bg": "#000000",
+    "color_header_bg": "#000000",
+    "color_header_link": "#ffffff",
+    "color_header_transparent": "#ffffff",
+    "color_menu_bar_bg": "#ffffff",
+    "color_menu_bar_text": "#161d25",
+    "color_footer_bg": "#efeded",
+    "color_footer_text": "#000",
+    "color_footer_subtext": "#666666",
+    "color_footer_link": "#666666",
+    "color_footer_link_hover": "#bbbbbb",
+    "color_footer_bg_mb": "#efeded",
+    "color_footer_bottom_bg": "#000000",
+    "color_footer_bottom_text": "#ffffff",
+    "color_footer_bottom_bg_mb": "#161d25",
+    "color_border": "#d9d9d9",
+    "img_overlay_bg": "#161d25",
+    "img_overlay_opacity": 34,
+    "type_base_font": "poppins_n4",
+    "use_custom_font_body": true,
+    "custom_body_font": "https://cdn.shopify.com/s/files/1/0561/2742/2636/files/Poppins-Medium.ttf?v=1621237713@500\nhttps://cdn.shopify.com/s/files/1/0561/2742/2636/files/Poppins-Bold.ttf?v=1619606091@700",
+    "custom_body_weight": "500",
+    "type_base_size": 14,
+    "type_base_line_height": 28,
+    "type_header_font": "poppins_n4",
+    "use_custom_font_heading": true,
+    "custom_heading_font": "https://cdn.shopify.com/s/files/1/0561/2742/2636/files/Poppins-ExtraBold.ttf?v=1619606131@800\nhttps://cdn.shopify.com/s/files/1/0561/2742/2636/files/Poppins-Bold.ttf?v=1619606091@700",
+    "custom_heading_weight": "700",
+    "h1_font_size": 50,
+    "h2_font_size": 38,
+    "type_header_base_size": 34,
+    "type_header_spacing": 0,
+    "btn_border_radius": 0,
+    "btn_line_height": 23,
+    "pcard_layout": "1",
+    "pcard_alignment": "center",
+    "pcard_image_ratio": "original",
+    "show_second_img": true,
+    "show_badge_sale": true,
+    "on_sale_badge": "show_percentage",
+    "show_badge_soldout": true,
+    "show_vendor": false,
+    "uppercase_prd_name": true,
+    "pcard_show_lowest_prices": true,
+    "variant_option_design1": "button",
+    "variant_option_design2": "color",
+    "product_colors": "red: #ff0000,\nyellow: #ffff00,\nblack: #000000,\nblue: #0000FF,\ngreen: #00ff00,\npurple: #800080,\nsilver: #c0c0c0,\nwhite: #F1F1F1,\nbrown: #7B3F00,\nlight-brown: #feb035,\ndark-turquoise: #23cddc,\norange: #fe9001,\ntan: #eacea7,\nviolet: #EE82EE,\npink: #FFC0CB,\ngrey: #808080,\npale: #888888",
+    "filter_color3": "Hot Pink",
+    "filter_color4": "White/Gray",
+    "filter_color5": "Royal Blue",
+    "filter_color6": "Heather Gray",
+    "filter_color7": "Burgundy",
+    "filter_color8": "Camo",
+    "filter_color9": "Black/White",
+    "filter_color10": "Taupe",
+    "filter_color11": "Black Patent",
+    "filter_color12": "Red Patent",
+    "filter_color13": "Nude",
+    "filter_color14": "Black PU",
+    "filter_color15": "Hunter Green",
+    "filter_color16": "Mocha",
+    "filter_color17": "Champagne",
+    "filter_color18": "Light Pink",
+    "filter_color19": "Black/Red",
+    "filter_color20": "Denim",
+    "filter_color21": "Charcoal",
+    "filter_color22": "Cocoa",
+    "share_twitter": true,
+    "contact_phone_number": "(215) 309-4705",
+    "contact_email": "customersupport@gotthelook.com",
+    "social_twitter_link": "",
+    "social_facebook_link": "https://facebook.com/gotthelookonline",
+    "social_pinterest_link": "",
+    "social_instagram_link": "https://instagram.com/gotthelookofficial",
+    "cart_notes_enable": false,
+    "enable_predictive_search": false,
+    "popular_search_queries": "Dresses, Heels, Sets, Jeans, Tops",
+    "wishlist_page": "wishlist",
+    "product_compare_page": "product-compare",
+    "custom_css": ".m-header.stuck header {\n    color: var(--color-header-text);\n    background-color: #000000 !important;\n}\n.m-section__heading {\n  letter-spacing: 4px;\n}\n.m-product-card__title .m-product-card__name {\n  font-weight: 700;\n  letter-spacing: 1px;\n}\n.m-custom-blog-post  {\n  border-top: 1px solid var(--color-border);\n}\n.m-article-card__title {\n  text-transform: uppercase;\n  letter-spacing: 0.5px;\n  font-size: 16px;\n}\n.m-footer--block-inner h3 {\n  letter-spacing: 0.5px;\n}\n.m-menu .m-menu__item--parent .m-menu__link--main {\n  font-weight: 700;\n}\n\n@media (min-width: 1024px) {\n  .m-custom-content-block-product {\n    padding: 80px 130px;\n    background: #efefef;\n  }\n  .m-footer--bottom-inner {\n    border-top: 1px solid #dedede;\n  }\n}\n.m-video .container-full,\n.m-custom-instagram .container-full {\n  padding-left: 0;\n  padding-right: 0;\n}\n\n/* Hide disabled slider section */\n[id*=\"slider_GnEiMw\"] { display: none !important; }\n\n/* Category grid 2x2 layout override */\n.m-image-cards--layout-4.m-category-2x2 .m-image-card {\n  grid-row: span 1 !important;\n  grid-column: span 2 !important;\n}\n.m-image-cards--layout-4.m-category-2x2 .m-mixed-layout__inner {\n  grid-template-rows: 1fr 1fr !important;\n}\n@media (min-width: 768px) {\n  .m-category-2x2 .m-image-card {\n    max-height: 500px;\n    overflow: hidden;\n  }\n  .m-category-2x2 .m-image-card img {\n    object-fit: cover;\n    object-position: top center;\n  }\n}\n\n/* Trust bar styling */\n.m-trust-bar {\n  border-top: 1px solid #e5e5e5;\n  border-bottom: 1px solid #e5e5e5;\n}\n.m-trust-bar .m-icon-box__heading {\n  font-size: 13px;\n  font-weight: 700;\n  text-transform: uppercase;\n  letter-spacing: 1px;\n  margin-bottom: 2px;\n}\n.m-trust-bar .m-icon-box__description {\n  font-size: 12px;\n  color: #666;\n}\n\n/* Scrolling promo bar */\n.m-scrolling-promotion-section .m-promotion__text {\n  font-weight: 700;\n  letter-spacing: 2px;\n  text-transform: uppercase;\n}\n\n/* Spring hero overlay */\n.m-hero--has-overlay:before {\n  opacity: 0.25 !important;\n}\n\n/* Trust bar - hide placeholder icons, text only */\n.m-trust-bar .m-icon-box__icon {\n  display: none;\n}\n.m-trust-bar .m-icon-box {\n  padding: 15px 10px;\n}\n.m-trust-bar .m-icon-box__heading {\n  font-size: 14px;\n  margin-bottom: 4px;\n}\n\n/* Countdown timer styling */\n.m-countdown-section {\n  letter-spacing: 3px;\n}\n.m-countdown-section .m-countdown__heading {\n  font-size: 18px;\n  font-weight: 700;\n  letter-spacing: 4px;\n  text-transform: uppercase;\n}\n\n/* Just Dropped section */\n.m-section--template--28708710711456__featured_collection_L6t3Qk .m-section__heading {\n  font-size: 42px;\n  letter-spacing: 6px;\n}\n\n/* Newsletter upgrade */\n.m-newsletter-section .m-section__heading {\n  letter-spacing: 3px;\n  font-size: 28px;\n}\n\n/* Trending Now section */\n.m-section--template--28708710711456__trending_collection .m-section__heading {\n  font-size: 42px;\n  letter-spacing: 6px;\n}\n\n/* Announcement bar upgrade */\n.m-announcement-bar {\n  font-weight: 700;\n  letter-spacing: 2px;\n  font-size: 13px;\n}\n\n/* Product card hover effect */\n.m-product-card:hover .m-product-card__name {\n  color: #f938b0;\n}\n\n/* Category grid heading */\n.m-category-2x2 .m-section__heading {\n  font-size: 36px;\n  letter-spacing: 6px;\n  text-transform: uppercase;\n}\n\n/* Accessories section heading */\n.m-image-cards--layout-1 .m-section__heading {\n  letter-spacing: 4px;\n}\n\n/* Button hover transitions */\n.m-button {\n  transition: all 0.3s ease;\n}\n.m-button--white:hover {\n  background-color: #f938b0 !important;\n  border-color: #f938b0 !important;\n}\n\n/* Mobile trust bar - 2x2 grid instead of scroll */\n@media (max-width: 767px) {\n  .m-trust-bar .m-mixed-layout {\n    overflow: visible !important;\n  }\n  .m-trust-bar .m-mixed-layout__inner {\n    display: grid !important;\n    grid-template-columns: 1fr 1fr !important;\n    gap: 0 !important;\n  }\n  .m-trust-bar .m-icon-box {\n    padding: 10px 8px;\n    text-align: center;\n  }\n  .m-trust-bar .m-icon-box__heading {\n    font-size: 11px;\n  }\n  .m-trust-bar .m-icon-box__description {\n    font-size: 10px;\n  }\n}\n\n/* Force overlay on mobile hero for text readability */\n@media screen and (max-width: 767px) {\n  .m-hero--has-overlay.m-hero__mobile-no-overlay::before {\n    display: block !important;\n    opacity: 0.35 !important;\n  }\n}\n\n/* Mobile countdown compact */\n@media (max-width: 767px) {\n  .m-countdown-section .m-countdown__heading {\n    font-size: 14px;\n    letter-spacing: 3px;\n  }\n}\n\n/* Collection page upgrades */\n.m-collection-header {\n  min-height: auto;\n}\n.m-collection-header__heading {\n  font-size: 32px;\n  letter-spacing: 6px;\n  text-transform: uppercase;\n  font-weight: 800;\n}\n@media (max-width: 767px) {\n  .m-collection-header__heading {\n    font-size: 22px;\n    letter-spacing: 4px;\n  }\n}\n\n/* Mobile 2-col grid for collections */\n@media (max-width: 767px) {\n  .m-collection-product-grid .m-product-card__name {\n    font-size: 11px;\n    line-height: 1.3;\n  }\n  .m-collection-product-grid .m-product-card__price {\n    font-size: 12px;\n  }\n}\n\n/* Mobile product card spacing */\n@media (max-width: 767px) {\n  .m-product-card__name {\n    font-size: 12px;\n  }\n  .m-product-card__price {\n    font-size: 13px;\n  }\n}\n\n/* Mobile sticky bar - Fashion Nova style */\n.m-mobile-sticky-bar {\n  background: #000 !important;\n  border-top: 2px solid #f938b0;\n}\n.m-mobile-sticky-bar--item {\n  padding: 12px 10px !important;\n  border-right-color: #222 !important;\n}\n.m-mobile-sticky-bar--item svg {\n  color: #fff;\n  width: 20px;\n  height: 20px;\n}\n.m-mobile-sticky-bar--item .m-cart-count-bubble {\n  background: #f938b0;\n  color: #fff;\n}\n\n/* Sticky ATC bar - more prominent on mobile */\n@media (max-width: 767px) {\n  .m-sticky-addtocart {\n    padding: 0 12px;\n    box-shadow: 0 -4px 20px rgba(0,0,0,0.15);\n  }\n  .m-sticky-addtocart .m-add-to-cart {\n    background: #f938b0 !important;\n    border-color: #f938b0 !important;\n    color: #fff !important;\n    font-weight: 700;\n    letter-spacing: 2px;\n    font-size: 14px;\n    padding: 14px 20px;\n    border-radius: 0;\n  }\n  .m-sticky-addtocart .m-product-option--dropdown-select {\n    font-size: 13px;\n    min-height: 44px;\n  }\n}\n\n/* Product page mobile enhancements */\n@media (max-width: 767px) {\n  .m-product-form .m-add-to-cart {\n    font-weight: 700;\n    letter-spacing: 2px;\n    font-size: 14px;\n    text-transform: uppercase;\n  }\n}\n\n/* Recently viewed products */\n.m-recently-viewed .m-section__heading {\n  font-size: 24px;\n  letter-spacing: 4px;\n  text-transform: uppercase;\n}",
+    "sale_popup_collection": "sale",
+    "sale_popup_time": "{{time}} ago - {{location}}",
+    "sale_popup_locations": "Khiri Rat Nikhom Thailand, Morgantown United States, Wuhu China, East Quincy United States, Raumbach Germany, Wuyang China, Tondela Portugal, Lemito Indonesia, N'Djamena Chad, Yanbei China, Silvassa India, Quangang China, Le Pallet France, Servon-sur-Vilaine France, Tumut Australia, Goodman United States, Keluke China, Rauchenwarth Austria, Harran Turkey",
+    "sale_popup_delay": "10-15",
+    "sale_popup_show_after": 3,
+    "sale_popup_max": 2,
+    "use_theme_currencies": true,
+    "size_chart": "size-guide",
+    "sale_popup_show_on_mobile": true,
+    "content_for_index": [],
+    "blocks": {
+      "6868439170666289573": {
+        "type": "shopify://apps/foxkit-upsells-cross-sells/blocks/foxkit-theme-helper/13f41957-6b79-47c1-99a2-e52431f06fff",
+        "disabled": false,
+        "settings": {}
+      },
+      "17332068787184144230": {
+        "type": "shopify://apps/spinnio-wheel-spin/blocks/star_rating/1d42278f-2151-4c55-a676-eedb2d0dbcc4",
+        "disabled": false,
+        "settings": {}
+      },
+      "15683396631634586217": {
+        "type": "shopify://apps/inbox/blocks/chat/841fc607-4181-4ad1-842d-e24d7f8bad6b",
+        "disabled": true,
+        "settings": {
+          "button_color": "#000000",
+          "secondary_color": "#ffffff",
+          "ternary_color": "#6a6a6a",
+          "button_icon": "chat_bubble",
+          "button_text": "chat_with_us",
+          "button_horizontal_position": "bottom_right",
+          "button_vertical_position": "lowest",
+          "greeting_message": ""
+        }
+      },
+      "7924418359578431505": {
+        "type": "shopify://apps/seoant-ai-seo/blocks/seoant-core/8e57283b-dcb0-4f7b-a947-fb5c57a0d59d",
+        "disabled": false,
+        "settings": {}
+      },
+      "5182184951224911228": {
+        "type": "shopify://apps/rapid-search/blocks/script/bd827795-feaa-41a8-9219-2b83f238aa7d",
+        "disabled": false,
+        "settings": {}
+      },
+      "855628211100114053": {
+        "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/klaviyo-onsite-embed/2632fe16-c075-4321-a88b-50b567f42507",
+        "disabled": false,
+        "settings": {}
+      },
+      "77950150-1273-4976-bbd3-584449423d26": {
+        "type": "shopify://apps/boost-ai-search-filter/blocks/boost-sd-ssr/7fc998ae-a150-4367-bab8-505d8a4503f7",
+        "disabled": false,
+        "settings": {
+          "templateId": "TjemOsCDDU"
+        }
+      },
+      "d829a1da-1508-4b7c-a55f-91d905da071c": {
+        "type": "shopify://apps/boost-ai-search-filter/blocks/instant-search-app-embedded/7fc998ae-a150-4367-bab8-505d8a4503f7",
+        "disabled": false,
+        "settings": {}
+      },
+      "13828304447940757039": {
+        "type": "shopify://apps/retargeting-for-google/blocks/script-block/a7e9a0a9-e2ad-4582-8cee-19ef96b598c0",
+        "disabled": false,
+        "settings": {}
+      },
+      "1513253815146976218": {
+        "type": "shopify://apps/omnisend-email-marketing-sms/blocks/app-embed/44704aa2-794f-4c5d-8c8e-039c841158e9",
+        "disabled": false,
+        "settings": {}
+      }
+    }
+  },
+  "presets": {
+    "Default": {
+      "sections": {
+        "featured-collection": {
+          "type": "featured-collection",
+          "settings": {
+            "collection": "frontpage"
+          }
+        },
+        "featured-product": {
+          "type": "featured-product",
+          "settings": {}
+        }
+      },
+      "content_for_index": [
+        "featured-collection",
+        "featured-product"
+      ]
+    }
+  },
+  "platform_customizations": {
+    "custom_css": []
+  }
+}

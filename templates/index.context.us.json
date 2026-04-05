@@ -1,0 +1,90 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "index.json",
+  "context": {
+    "market": "us"
+  },
+  "sections": {
+    "spring_hero_main": {
+      "settings": {
+        "image": "shopify://shop_images/st2025_pink.jpg",
+        "mb_image": "shopify://shop_images/st2025_pink.jpg"
+      },
+      "blocks": {}
+    },
+    "slider_GnEiMw": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {
+        "slider_item_j8yKed": {
+          "disabled": false,
+          "settings": {
+            "background": "shopify://shop_images/EC0309B6-1B3B-42A5-A4DC-2CE6D8219B77.jpg",
+            "mb_background": "shopify://shop_images/EC0309B6-1B3B-42A5-A4DC-2CE6D8219B77.jpg",
+            "content_in_container": false,
+            "text_size": "large",
+            "text_color": "white",
+            "subheading": "COUPON CODE: FEB20OFF",
+            "title": "20% any purchase over $50.00",
+            "description": "",
+            "image_link": "shopify://collections/all-shoes-1"
+          }
+        }
+      }
+    },
+    "brands_list_kajbBV": {
+      "disabled": true,
+      "settings": {},
+      "blocks": {}
+    },
+    "image_with_text_2_f6hqiW": {
+      "settings": {
+        "image": "shopify://shop_images/TT7510.png",
+        "image_link": "shopify://collections/all-dresses-jumpsuits",
+        "title": "SHOP DRESSES",
+        "text": "",
+        "button_link": "shopify://collections/all-dresses",
+        "mb_image": "shopify://shop_images/IMG_3666.jpg"
+      },
+      "blocks": {}
+    },
+    "image_with_text_2_rbKkzm": {
+      "settings": {
+        "image": "shopify://shop_images/TT7510.png",
+        "mb_image": "shopify://shop_images/TT7510.png"
+      },
+      "blocks": {}
+    },
+    "image_with_text_2_mWqqrW": {
+      "settings": {
+        "image": "shopify://shop_images/IMG_3670_-_Copy.jpg",
+        "text_alignment_mobile": "center",
+        "mb_image": "shopify://shop_images/IMG_3670_-_Copy.jpg"
+      },
+      "blocks": {}
+    },
+    "image_with_text_2_tBTqYk": {
+      "settings": {
+        "image": "shopify://shop_images/High_Shaft_Folded_Wedge_Boot_Got_the_Look.png",
+        "image_link": "shopify://collections/boots-1",
+        "text_alignment": "center",
+        "title": "SHOP BOOTS",
+        "mb_image": "shopify://shop_images/High_Shaft_Folded_Wedge_Boot_Got_the_Look.png"
+      },
+      "blocks": {}
+    },
+    "image_with_text_1_mmiAhR": {
+      "disabled": false,
+      "settings": {},
+      "blocks": {}
+    }
+  }
+}

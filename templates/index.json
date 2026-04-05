@@ -1,0 +1,1037 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "spring_hero_main": {
+      "type": "image-with-text-2",
+      "settings": {
+        "container": "w-full",
+        "hero_size": "adapt",
+        "show_overlay": true,
+        "image": "shopify://shop_images/st2025_pink.jpg",
+        "bg_position": "center",
+        "image_link": "shopify://collections/new-arrivals",
+        "parallax": false,
+        "content_in_container": true,
+        "content_position": "center middle",
+        "text_alignment": "center",
+        "text_size": "large",
+        "text_color": "white",
+        "title": "Spring Into Style",
+        "subtitle": "New Season. New Looks.",
+        "text": "",
+        "button_label": "SHOP NEW ARRIVALS",
+        "button_link": "shopify://collections/new-arrivals",
+        "button_style": "m-button--white",
+        "button_size": "m-button--large",
+        "text_alignment_mobile": "center",
+        "mb_image": "shopify://shop_images/st2025_pink.jpg",
+        "use_content_above": true,
+        "custom_class": "",
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true
+      }
+    },
+    "scrolling_promo_spring": {
+      "type": "scrolling-promotion",
+      "blocks": {
+        "promo_1": {
+          "type": "announcement",
+          "settings": {
+            "custom_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'/></svg>",
+            "icon_size": "small",
+            "text": "SPRING COLLECTION NOW LIVE",
+            "text_size": 16
+          }
+        },
+        "promo_2": {
+          "type": "announcement",
+          "settings": {
+            "custom_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><circle cx='12' cy='12' r='10'/><path d='M16 8l-8 8'/><circle cx='8.5' cy='8.5' r='1.5'/><circle cx='15.5' cy='15.5' r='1.5'/></svg>",
+            "icon_size": "small",
+            "text": "UP TO 50% OFF SELECT STYLES",
+            "text_size": 16
+          }
+        },
+        "promo_3": {
+          "type": "announcement",
+          "settings": {
+            "custom_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><rect x='1' y='3' width='15' height='13'/><polygon points='16 8 20 8 23 11 23 16 16 16 16 8'/><circle cx='5.5' cy='18.5' r='2.5'/><circle cx='18.5' cy='18.5' r='2.5'/></svg>",
+            "icon_size": "small",
+            "text": "FREE SHIPPING OVER $60",
+            "text_size": 16
+          }
+        },
+        "promo_4": {
+          "type": "announcement",
+          "settings": {
+            "custom_svg": "<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'><path d='M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z'/></svg>",
+            "icon_size": "small",
+            "text": "NEW ARRIVALS WEEKLY",
+            "text_size": 16
+          }
+        }
+      },
+      "block_order": [
+        "promo_1",
+        "promo_2",
+        "promo_3",
+        "promo_4"
+      ],
+      "settings": {
+        "container": "w-full",
+        "direction": "left",
+        "speed": 25,
+        "item_gap": 80,
+        "item_gap_mobile": 40,
+        "text_color": "#ffffff",
+        "bg_color": "#f938b0",
+        "padding_top": 12,
+        "padding_bottom": 12,
+        "custom_class": ""
+      }
+    },
+    "countdown_spring_sale": {
+      "type": "countdown-timer",
+      "disabled": true,
+      "settings": {
+        "container": "w-full",
+        "section_height": "small",
+        "align": "center",
+        "background_color": "#000000",
+        "heading": "SPRING SALE ENDS IN",
+        "time": "2026-04-01 23:59:59",
+        "button_label": "SHOP THE SALE",
+        "button_link": "shopify://collections/new-arrivals",
+        "button_style": "m-button--white",
+        "button_size": "",
+        "padding_top": 30,
+        "padding_bottom": 30,
+        "custom_class": "",
+        "animations": "inherit"
+      }
+    },
+    "trust_bar_spring": {
+      "type": "icon-box",
+      "blocks": {
+        "trust_shipping": {
+          "type": "iconbox",
+          "settings": {
+            "image_by_url": "",
+            "title": "Free Shipping Over $60",
+            "description": "<p>Fast & reliable delivery</p>"
+          }
+        },
+        "trust_returns": {
+          "type": "iconbox",
+          "settings": {
+            "image_by_url": "",
+            "title": "Easy Returns",
+            "description": "<p>Hassle-free 30-day returns</p>"
+          }
+        },
+        "trust_secure": {
+          "type": "iconbox",
+          "settings": {
+            "image_by_url": "",
+            "title": "Secure Checkout",
+            "description": "<p>100% encrypted & safe</p>"
+          }
+        },
+        "trust_support": {
+          "type": "iconbox",
+          "settings": {
+            "image_by_url": "",
+            "title": "We're Here For You",
+            "description": "<p>Real support, real people</p>"
+          }
+        }
+      },
+      "block_order": [
+        "trust_shipping",
+        "trust_returns",
+        "trust_secure",
+        "trust_support"
+      ],
+      "settings": {
+        "heading": "",
+        "heading_size": "h3",
+        "subheading": "",
+        "description": "",
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "background_color": "rgba(0,0,0,0)",
+        "item_per_row": 4,
+        "item_gap": 30,
+        "item_gap_mobile": 10,
+        "card_style": "horizontal",
+        "image_max_width": "",
+        "content_alignment": "center",
+        "hover_effect": "none",
+        "enable_slider": false,
+        "show_pagination": false,
+        "show_navigation": false,
+        "use_scroll_mobile": false,
+        "use_grid_column_mb": true,
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "custom_class": "m-trust-bar",
+        "animations": "inherit"
+      }
+    },
+    "slider_GnEiMw": {
+      "type": "slider",
+      "disabled": true,
+      "blocks": {
+        "slider_item_j8yKed": {
+          "type": "slider_item",
+          "disabled": true,
+          "settings": {
+            "background": "shopify://shop_images/sneaker_header.png",
+            "content_in_container": false,
+            "content_position": "center bottom",
+            "text_alignment": "center",
+            "text_size": "medium",
+            "text_color": "white",
+            "subheading": "",
+            "title": "Next Step: Elevated Sneakers",
+            "description": "",
+            "image_link": "https://gotthelook.com/collections/sneakers-1",
+            "button_text": "Shop now",
+            "button_link": "https://gotthelook.com/collections/sneakers-1",
+            "button_style": "m-button--primary",
+            "button_size": "",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": "New Collection",
+            "footer_button": "Shop Now",
+            "footer_link": ""
+          }
+        },
+        "slider_item_TQwFRC": {
+          "type": "slider_item",
+          "disabled": true,
+          "settings": {
+            "background": "shopify://shop_images/IMG_0076.png",
+            "content_in_container": false,
+            "content_position": "center middle",
+            "text_alignment": "center",
+            "text_size": "medium",
+            "text_color": "white",
+            "subheading": "",
+            "title": "Bottoms Up!",
+            "description": "",
+            "image_link": "https://gotthelook.com/collections/all-bottoms",
+            "button_text": "Shop now",
+            "button_link": "https://gotthelook.com/collections/all-bottoms",
+            "button_style": "m-button--primary",
+            "button_size": "",
+            "show_footer": false,
+            "footer_alignment": "end",
+            "footer_text": "New Collection",
+            "footer_button": "Shop Now",
+            "footer_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slider_item_j8yKed",
+        "slider_item_TQwFRC"
+      ],
+      "settings": {
+        "container": "w-full",
+        "slideshow_height": "medium",
+        "show_overlay": false,
+        "dots_position": "bottom",
+        "dots_color": "light",
+        "show_dots": true,
+        "show_arrows": true,
+        "autorotate": true,
+        "autorotate_speed": 3,
+        "use_content_above": false,
+        "custom_class": "",
+        "animations": "inherit"
+      }
+    },
+    "brands_list_kajbBV": {
+      "type": "brands-list",
+      "blocks": {
+        "image_gMgG96": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Leopard3.webp",
+            "image_by_url": "",
+            "image_link": "https://gotthelook.com/collections/mini-dresses-1",
+            "max_width": "150px"
+          }
+        },
+        "image_TXiYR3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/D11778-F2_56808fc5-b295-4d75-9ffc-d7df27db55b3.webp",
+            "image_by_url": "",
+            "image_link": "https://gotthelook.com/collections/midi-dress",
+            "max_width": "150px"
+          }
+        },
+        "image_6U6KRY": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/22237780_1193d154-c591-4e94-bbb6-4fc531effbd2.webp",
+            "image_by_url": "",
+            "image_link": "https://gotthelook.com/collections/maxi-dresses-1",
+            "max_width": "150px"
+          }
+        }
+      },
+      "block_order": [
+        "image_gMgG96",
+        "image_TXiYR3",
+        "image_6U6KRY"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Shop Dresses By Length",
+        "heading_size": "h3",
+        "subheading": "",
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "background_color": "rgba(0,0,0,0)",
+        "item_per_row": 3,
+        "enable_slider": true,
+        "autorotate": true,
+        "autorotate_speed": 3,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "custom_class": "",
+        "animations": "inherit"
+      }
+    },
+    "category_grid_desktop": {
+      "type": "image-with-text-1",
+      "blocks": {
+        "cat_sets": {
+          "type": "item",
+          "settings": {
+            "content_position": "bottom_center",
+            "content_alignment": "center",
+            "text_size": "large",
+            "text_color": "white",
+            "image": "shopify://shop_images/6a8b6909-54cf-41c6-9944-9ec378703ace.png",
+            "mobile_image": "shopify://shop_images/6a8b6909-54cf-41c6-9944-9ec378703ace.png",
+            "link": "https://gotthelook.com/collections/all-sets",
+            "title": "SETS",
+            "subtitle": "",
+            "button_label": "Shop now",
+            "button_style": "m-button--white",
+            "button_size": "",
+            "button_fixed": true
+          }
+        },
+        "cat_tops": {
+          "type": "item",
+          "settings": {
+            "content_position": "bottom_center",
+            "content_alignment": "center",
+            "text_size": "large",
+            "text_color": "white",
+            "image": "shopify://shop_images/top_it_off_hq.png",
+            "mobile_image": "shopify://shop_images/top_it_off_hq.png",
+            "link": "https://gotthelook.com/collections/all-tops",
+            "title": "TOPS",
+            "subtitle": "",
+            "button_label": "Shop now",
+            "button_style": "m-button--white",
+            "button_size": "",
+            "button_fixed": true
+          }
+        },
+        "cat_bottoms": {
+          "type": "item",
+          "settings": {
+            "content_position": "bottom_center",
+            "content_alignment": "center",
+            "text_size": "large",
+            "text_color": "white",
+            "image": "shopify://shop_images/bottoms_5dca06af-1d93-4ce6-9925-7921da1c79c0.png",
+            "mobile_image": "shopify://shop_images/bottoms_5dca06af-1d93-4ce6-9925-7921da1c79c0.png",
+            "link": "https://gotthelook.com/collections/all-bottoms",
+            "title": "BOTTOMS",
+            "subtitle": "",
+            "button_label": "Shop now",
+            "button_style": "m-button--white",
+            "button_size": "",
+            "button_fixed": true
+          }
+        },
+        "cat_shoes": {
+          "type": "item",
+          "settings": {
+            "content_position": "bottom_center",
+            "content_alignment": "center",
+            "text_size": "large",
+            "text_color": "white",
+            "image": "shopify://shop_images/872083F4-5ABC-4B4D-90A1-7AFA8057CD3A.png",
+            "mobile_image": "shopify://shop_images/872083F4-5ABC-4B4D-90A1-7AFA8057CD3A.png",
+            "link": "https://gotthelook.com/collections/all-shoes-1",
+            "title": "SHOES & BOOTS",
+            "subtitle": "",
+            "button_label": "Shop now",
+            "button_style": "m-button--white",
+            "button_size": "",
+            "button_fixed": true
+          }
+        },
+        "cat_dresses": {
+          "type": "item",
+          "settings": {
+            "content_position": "bottom_center",
+            "content_alignment": "center",
+            "text_size": "large",
+            "text_color": "white",
+            "image": "shopify://shop_images/Leopard3.webp",
+            "mobile_image": "shopify://shop_images/Leopard3.webp",
+            "link": "https://gotthelook.com/collections/all-dresses-jumpsuits",
+            "title": "DRESSES",
+            "subtitle": "",
+            "button_label": "Shop now",
+            "button_style": "m-button--white",
+            "button_size": "",
+            "button_fixed": true
+          }
+        },
+        "cat_jumpers": {
+          "type": "item",
+          "settings": {
+            "content_position": "bottom_center",
+            "content_alignment": "center",
+            "text_size": "large",
+            "text_color": "white",
+            "image": "shopify://shop_images/D11778-F2_56808fc5-b295-4d75-9ffc-d7df27db55b3.webp",
+            "mobile_image": "shopify://shop_images/D11778-F2_56808fc5-b295-4d75-9ffc-d7df27db55b3.webp",
+            "link": "https://gotthelook.com/collections/jumper-romper-2025",
+            "title": "JUMPERS & ROMPERS",
+            "subtitle": "",
+            "button_label": "Shop now",
+            "button_style": "m-button--white",
+            "button_size": "",
+            "button_fixed": true
+          }
+        }
+      },
+      "block_order": [
+        "cat_shoes",
+        "cat_bottoms",
+        "cat_dresses",
+        "cat_sets",
+        "cat_tops",
+        "cat_jumpers"
+      ],
+      "settings": {
+        "heading": "Explore The Shop",
+        "heading_size": "h3",
+        "subheading": "",
+        "description": "",
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "background_color": "rgba(0,0,0,0)",
+        "layout": "layout_1",
+        "gap": 15,
+        "use_scroll_mobile": true,
+        "mobile_gap": 10,
+        "padding_top": 30,
+        "padding_bottom": 30,
+        "custom_class": "",
+        "animations": "inherit"
+      }
+    },
+    "image_with_text_2_f6hqiW": {
+      "type": "image-with-text-2",
+      "disabled": true,
+      "settings": {
+        "container": "w-full",
+        "hero_size": "medium",
+        "show_overlay": false,
+        "image": "shopify://shop_images/sets_2.png",
+        "bg_position": "center",
+        "image_link": "https://gotthelook.com/collections/all-sets",
+        "parallax": false,
+        "content_in_container": false,
+        "content_position": "right bottom",
+        "text_alignment": "center",
+        "text_size": "large",
+        "text_color": "dark",
+        "title": "SHOP SETS",
+        "subtitle": "",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "m-button--primary",
+        "button_size": "",
+        "text_alignment_mobile": "center",
+        "mb_image": "shopify://shop_images/sets_2.png",
+        "use_content_above": true,
+        "custom_class": "",
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true
+      }
+    },
+    "image_with_text_2_rbKkzm": {
+      "type": "image-with-text-2",
+      "disabled": true,
+      "settings": {
+        "container": "w-full",
+        "hero_size": "medium",
+        "show_overlay": false,
+        "image": "shopify://shop_images/New_arrival_sets_collage.png",
+        "bg_position": "center",
+        "image_link": "https://gotthelook.com/collections/all-tops",
+        "parallax": false,
+        "content_in_container": false,
+        "content_position": "right bottom",
+        "text_alignment": "center",
+        "text_size": "large",
+        "text_color": "dark",
+        "title": "Shop Tops",
+        "subtitle": "",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "m-button--primary",
+        "button_size": "",
+        "text_alignment_mobile": "center",
+        "mb_image": "shopify://shop_images/tops_2.png",
+        "use_content_above": true,
+        "custom_class": "",
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true
+      }
+    },
+    "image_with_text_2_mWqqrW": {
+      "type": "image-with-text-2",
+      "disabled": true,
+      "settings": {
+        "container": "w-full",
+        "hero_size": "medium",
+        "show_overlay": false,
+        "image": "shopify://shop_images/IMG_0076_afd5c669-d457-4f14-b10b-505187cf933f.png",
+        "bg_position": "center",
+        "image_link": "https://gotthelook.com/collections/all-bottoms",
+        "parallax": false,
+        "content_in_container": false,
+        "content_position": "right bottom",
+        "text_alignment": "center",
+        "text_size": "large",
+        "text_color": "dark",
+        "title": "SHOP BOTTOMS",
+        "subtitle": "",
+        "text": "",
+        "button_label": "",
+        "button_link": "https://gotthelook.com/collections/all-bottoms",
+        "button_style": "m-button--primary",
+        "button_size": "",
+        "text_alignment_mobile": "center",
+        "mb_image": "shopify://shop_images/bottoms_5dca06af-1d93-4ce6-9925-7921da1c79c0.png",
+        "use_content_above": true,
+        "custom_class": "",
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true
+      }
+    },
+    "image_with_text_2_tBTqYk": {
+      "type": "image-with-text-2",
+      "disabled": true,
+      "settings": {
+        "container": "w-full",
+        "hero_size": "medium",
+        "show_overlay": false,
+        "image": "shopify://shop_images/fall_shoes.png",
+        "bg_position": "center",
+        "image_link": "shopify://collections/all-shoes-1",
+        "parallax": false,
+        "content_in_container": false,
+        "content_position": "right bottom",
+        "text_alignment": "center",
+        "text_size": "large",
+        "text_color": "dark",
+        "title": "SHOP SHOES",
+        "subtitle": "",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "m-button--primary",
+        "button_size": "m-button--large",
+        "text_alignment_mobile": "center",
+        "mb_image": "shopify://shop_images/fall_shoes.png",
+        "use_content_above": true,
+        "custom_class": "",
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true
+      }
+    },
+    "spring_hero_mid": {
+      "type": "image-with-text-2",
+      "disabled": true,
+      "settings": {
+        "container": "w-full",
+        "hero_size": "medium",
+        "show_overlay": true,
+        "image": "shopify://shop_images/st2025_pink.jpg",
+        "bg_position": "center",
+        "image_link": "shopify://collections/new-arrivals",
+        "parallax": false,
+        "content_in_container": true,
+        "content_position": "center middle",
+        "text_alignment": "center",
+        "text_size": "large",
+        "text_color": "white",
+        "title": "Fresh Fits For The Season",
+        "subtitle": "Spring '26 Collection",
+        "text": "",
+        "button_label": "SHOP THE COLLECTION",
+        "button_link": "shopify://collections/new-arrivals",
+        "button_style": "m-button--white",
+        "button_size": "m-button--large",
+        "text_alignment_mobile": "center",
+        "mb_image": "shopify://shop_images/st2025_pink.jpg",
+        "use_content_above": true,
+        "custom_class": "",
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true
+      }
+    },
+    "image_with_text_1_mmiAhR": {
+      "type": "image-with-text-1",
+      "blocks": {
+        "item_jacket": {
+          "type": "item",
+          "settings": {
+            "content_position": "bottom_center",
+            "content_alignment": "center",
+            "text_size": "medium",
+            "text_color": "white",
+            "image": "shopify://shop_images/4C90495F-6FDF-4447-A5CB-E14216299F97.png",
+            "mobile_image": "shopify://shop_images/4C90495F-6FDF-4447-A5CB-E14216299F97.png",
+            "link": "https://gotthelook.com/collections/coats-jackets",
+            "title": "The Jacket",
+            "subtitle": "",
+            "button_label": "Shop now",
+            "button_style": "m-button--white",
+            "button_size": "",
+            "button_fixed": true
+          }
+        },
+        "item_top": {
+          "type": "item",
+          "settings": {
+            "content_position": "bottom_center",
+            "content_alignment": "center",
+            "text_size": "medium",
+            "text_color": "white",
+            "image": "shopify://shop_images/IMG-8362.png",
+            "mobile_image": "shopify://shop_images/IMG-8362.png",
+            "link": "https://gotthelook.com/collections/all-tops",
+            "title": "The Top",
+            "subtitle": "",
+            "button_label": "Shop now",
+            "button_style": "m-button--white",
+            "button_size": "",
+            "button_fixed": true
+          }
+        },
+        "item_denim": {
+          "type": "item",
+          "settings": {
+            "content_position": "bottom_center",
+            "content_alignment": "center",
+            "text_size": "medium",
+            "text_color": "white",
+            "image": "shopify://shop_images/IMG-8376.png",
+            "mobile_image": "shopify://shop_images/IMG-8376.png",
+            "link": "https://gotthelook.com/collections/jeans-joggers",
+            "title": "The Denim",
+            "subtitle": "",
+            "button_label": "Shop now",
+            "button_style": "m-button--white",
+            "button_size": "",
+            "button_fixed": true
+          }
+        },
+        "item_bag": {
+          "type": "item",
+          "settings": {
+            "content_position": "bottom_center",
+            "content_alignment": "center",
+            "text_size": "medium",
+            "text_color": "white",
+            "image": "shopify://shop_images/B12-881-12SILVER.png",
+            "mobile_image": "shopify://shop_images/B12-881-12SILVER.png",
+            "link": "https://gotthelook.com/collections/handbags-2025",
+            "title": "The Bag",
+            "subtitle": "",
+            "button_label": "Shop now",
+            "button_style": "m-button--white",
+            "button_size": "",
+            "button_fixed": true
+          }
+        },
+        "item_heels": {
+          "type": "item",
+          "settings": {
+            "content_position": "bottom_center",
+            "content_alignment": "center",
+            "text_size": "medium",
+            "text_color": "white",
+            "image": "shopify://shop_images/IMG-8212.png",
+            "mobile_image": "shopify://shop_images/IMG-8212.png",
+            "link": "https://gotthelook.com/collections/all-shoes-1",
+            "title": "The Heels",
+            "subtitle": "",
+            "button_label": "Shop now",
+            "button_style": "m-button--white",
+            "button_size": "",
+            "button_fixed": true
+          }
+        }
+      },
+      "block_order": [
+        "item_jacket",
+        "item_top",
+        "item_denim",
+        "item_bag",
+        "item_heels"
+      ],
+      "settings": {
+        "heading": "Complete The Look",
+        "heading_size": "h3",
+        "subheading": "",
+        "description": "",
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "background_color": "rgba(0,0,0,0)",
+        "layout": "layout_1",
+        "gap": 15,
+        "use_scroll_mobile": true,
+        "mobile_gap": 10,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "custom_class": "",
+        "animations": "inherit"
+      }
+    },
+    "customer_favorites": {
+      "type": "featured-collection",
+      "settings": {
+        "heading": "Customer Favorites",
+        "heading_size": "h3",
+        "subheading": "",
+        "description": "",
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "background_color": "rgba(0,0,0,0)",
+        "collection": "all",
+        "enable_flashsale": false,
+        "show_countdown": false,
+        "product_to_show": 8,
+        "items_per_row": 4,
+        "item_gap": 10,
+        "pcard_layout": "1",
+        "pcard_image_ratio": "",
+        "show_vendor": false,
+        "hide_title": false,
+        "enable_slider": true,
+        "show_pagination": true,
+        "show_navigation": true,
+        "button_type": "link",
+        "button_text": "SHOP ALL FAVORITES",
+        "button_style": "m-button--primary",
+        "button_size": "m-button--large",
+        "infinite_load": false,
+        "max_page_load": 2,
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 6,
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "custom_class": "",
+        "animations": "inherit"
+      }
+    },
+    "featured_collection_L6t3Qk": {
+      "type": "featured-collection",
+      "settings": {
+        "heading": "Just Dropped",
+        "heading_size": "h3",
+        "subheading": "",
+        "description": "",
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "background_color": "#000000",
+        "collection": "new-arrivals",
+        "enable_flashsale": false,
+        "show_countdown": false,
+        "product_to_show": 8,
+        "items_per_row": 4,
+        "item_gap": 10,
+        "pcard_layout": "1",
+        "pcard_image_ratio": "",
+        "show_vendor": false,
+        "hide_title": false,
+        "enable_slider": true,
+        "show_pagination": true,
+        "show_navigation": true,
+        "button_type": "link",
+        "button_text": "VIEW ALL NEW ARRIVALS",
+        "button_style": "m-button--white",
+        "button_size": "m-button--large",
+        "infinite_load": false,
+        "max_page_load": 2,
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 6,
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "custom_class": "",
+        "animations": "inherit"
+      }
+    },
+    "640b357c-3b93-4ed8-990b-6b07bdfb359e": {
+      "type": "newsletter",
+      "blocks": {
+        "image_i3mUJU": {
+          "type": "image",
+          "settings": {
+            "image_width": "66%"
+          }
+        }
+      },
+      "block_order": [
+        "image_i3mUJU"
+      ],
+      "custom_css": [
+        ".m-newsletter-form__button {font-size: 18px; background-color: #000; color: #fff; border: 1px solid #000;}",
+        ".m-newsletter-form__button:hover {background-color: #fff; color: #000;}"
+      ],
+      "settings": {
+        "container": "w-full",
+        "background_color": "",
+        "form_layout": "vertical",
+        "form_design": "1",
+        "heading": "JOIN THE LIST. GET 15% OFF YOUR FIRST ORDER.",
+        "description": "",
+        "text_size": "h2",
+        "email_placeholder": "Enter your email",
+        "submit_button": "Subscribe",
+        "text_color": "black",
+        "show_icon": true,
+        "icon_img_width": "30",
+        "show_agreement": false,
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "custom_class": "",
+        "animations": "inherit"
+      }
+    },
+    "testimonials_Rdfajc": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_GXQdnR": {
+          "type": "testimonial",
+          "settings": {
+            "title": "A go-to!",
+            "description": "<p>One of my favorite stores. <br/>Always got something for a party, vacation or night out. Lots of <br/>variety. Massive shoe inventory. If you need something to wear out for a<br/> girls night, birthday celebration, vacation....go here!</p>",
+            "footer": "<p>Dakota B.</p>",
+            "image_text": "",
+            "image_link": "",
+            "product": ""
+          }
+        },
+        "testimonial_PkpkGp": {
+          "type": "testimonial",
+          "settings": {
+            "title": "New Shoes, Anyone?",
+            "description": "<p>My go to place when I need a <br/>new pair of shoes which is always. They never disappoint. They always <br/>have the best shoes and great prices. Oh and did I mention how great the<br/> clothes are too! Everything from jeans to hot dresses!</p>",
+            "footer": "<p>Cindy C.</p>",
+            "image_text": "",
+            "image_link": "",
+            "product": ""
+          }
+        },
+        "testimonial_4NCiYH": {
+          "type": "testimonial",
+          "settings": {
+            "title": "Got the Look!",
+            "description": "<p>Always have great deals and the staff is very helpful. I think they deserve more stars ✨. This is my go to fashion store.They got the look and so do I. </p>",
+            "footer": "<p>April C.</p>",
+            "image_text": "",
+            "image_link": "",
+            "product": ""
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_GXQdnR",
+        "testimonial_PkpkGp",
+        "testimonial_4NCiYH"
+      ],
+      "settings": {
+        "heading": "Don't Just Take Our Word For It",
+        "heading_size": "h2",
+        "subheading": "",
+        "description": "",
+        "header_alignment": "center",
+        "container": "w-full",
+        "background_color": "#000000",
+        "design": "testimonials-1",
+        "show_stars": true,
+        "autorotate": false,
+        "show_navigation": false,
+        "show_pagination": true,
+        "star_color": "#f938b0",
+        "padding_top": 50,
+        "padding_bottom": 50,
+        "custom_class": "",
+        "animations": "inherit"
+      }
+    },
+    "168df28f-3e08-41b2-abbe-85a74bc0eba2": {
+      "type": "image-with-text",
+      "custom_css": [
+        "p {font-size: 16px; line-height: 1.5; margin-bottom: 20px;}",
+        "ul {line-height: 30px; font-size: 16px;}",
+        "h3 {margin-bottom: 30px; margin-top: 50px;}",
+        ".m-richtext__button a {font-size: 18px; margin-top: 30px; margin-bottom: 50px;}"
+      ],
+      "settings": {
+        "heading": "",
+        "heading_size": "h3",
+        "subheading": "",
+        "container": "container-fluid",
+        "background_color": "#000000",
+        "item_gap": 56,
+        "item_gap_mobile": 30,
+        "image": "shopify://shop_images/20539299_3d0d2dce-19c7-44bb-976e-9169bcf739ce.webp",
+        "link": "",
+        "layout": "left",
+        "image_column_size": "6",
+        "hover_effect": false,
+        "title": "Got The Look: Your Style, Your Statement",
+        "sub_title": "",
+        "text": "<p>For over a decade, <strong>Got The Look</strong> has been all about helping you define your style with confidence. Fashion is more than what you wear—it’s how you express yourself, and we’re here to bring you the latest trends that inspire and empower.</p><p>From statement pieces to everyday essentials, every item is thoughtfully selected to keep you ahead of the fashion curve. Whether you love the ease of online shopping or prefer to explore in-store, we’re here to make your shopping experience effortless and exciting.</p><p><strong>Shop online</strong> for a seamless selection of the latest styles, or <strong>visit us in-store</strong> to see, feel, and try on the looks that speak to you. However you shop, you’ll always find something that makes you stand out.</p>",
+        "text_size": "large",
+        "content_alignment": "left",
+        "button_label": "VIEW MORE",
+        "button_link": "shopify://pages/about-us",
+        "button_style": "m-button--white",
+        "button_size": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "custom_class": "",
+        "animations": "inherit"
+      }
+    },
+    "trending_collection": {
+      "type": "featured-collection",
+      "settings": {
+        "heading": "More From Got The Look",
+        "heading_size": "h3",
+        "subheading": "",
+        "description": "",
+        "header_alignment": "center",
+        "container": "container-fluid",
+        "background_color": "rgba(0,0,0,0)",
+        "collection": "all-dresses-jumpsuits",
+        "enable_flashsale": false,
+        "show_countdown": false,
+        "product_to_show": 8,
+        "items_per_row": 4,
+        "item_gap": 10,
+        "pcard_layout": "1",
+        "pcard_image_ratio": "",
+        "show_vendor": false,
+        "hide_title": false,
+        "enable_slider": true,
+        "show_pagination": true,
+        "show_navigation": true,
+        "button_type": "link",
+        "button_text": "VIEW ALL BEST SELLERS",
+        "button_style": "m-button--primary",
+        "button_size": "m-button--large",
+        "infinite_load": false,
+        "max_page_load": 2,
+        "mobile_disable_slider": false,
+        "use_scroll_mobile": true,
+        "item_gap_mobile": 6,
+        "padding_top": 40,
+        "padding_bottom": 40,
+        "custom_class": "",
+        "animations": "inherit"
+      }
+    },
+    "162123936329b4d610": {
+      "type": "blog-posts",
+      "disabled": true,
+      "custom_css": [
+        "h2 {letter-spacing: 0px;}"
+      ],
+      "settings": {
+        "heading": "OUR JOURNAL",
+        "heading_size": "h3",
+        "subheading": "",
+        "description": "",
+        "header_alignment": "center",
+        "container": "container",
+        "background_color": "#ffffff",
+        "blog": "news",
+        "limit": 3,
+        "column": 3,
+        "column_gap": 30,
+        "mobile_gap": 16,
+        "article_image_aspect_ratio": "4/3",
+        "article_align_content": "text-center",
+        "article_show_tags": true,
+        "article_show_date": true,
+        "article_show_excerpt": false,
+        "article_show_button": false,
+        "button_link": "",
+        "button_text": "VIEW MORE",
+        "button_style": "m-button--primary",
+        "button_size": "",
+        "use_scroll_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "custom_class": "m-custom-blog-post",
+        "animations": "inherit"
+      }
+    }
+  },
+  "order": [
+    "spring_hero_main",
+    "scrolling_promo_spring",
+    "category_grid_desktop",
+    "customer_favorites",
+    "featured_collection_L6t3Qk",
+    "trending_collection",
+    "image_with_text_1_mmiAhR",
+    "trust_bar_spring",
+    "testimonials_Rdfajc",
+    "168df28f-3e08-41b2-abbe-85a74bc0eba2",
+    "640b357c-3b93-4ed8-990b-6b07bdfb359e",
+    "spring_hero_mid",
+    "countdown_spring_sale",
+    "slider_GnEiMw",
+    "brands_list_kajbBV",
+    "image_with_text_2_f6hqiW",
+    "image_with_text_2_rbKkzm",
+    "image_with_text_2_mWqqrW",
+    "image_with_text_2_tBTqYk",
+    "162123936329b4d610"
+  ]
+}

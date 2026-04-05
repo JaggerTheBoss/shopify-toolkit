@@ -1,0 +1,200 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "e8a4f537-d1de-474e-a672-a1d72e6976db": {
+      "type": "image-with-text-2",
+      "custom_css": [
+        "h1 {font-size: 45px; color: #fff; letter-spacing: 0px;}"
+      ],
+      "settings": {
+        "container": "w-full",
+        "hero_size": "small",
+        "show_overlay": false,
+        "image": "shopify://shop_images/Mask_group.png",
+        "bg_position": "center",
+        "image_link": "",
+        "parallax": false,
+        "content_in_container": false,
+        "content_position": "center middle",
+        "text_alignment": "center",
+        "text_size": "large",
+        "text_color": "white",
+        "title": "<h1>FAQ's</h1>",
+        "subtitle": "",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "m-button--primary",
+        "button_size": "",
+        "text_alignment_mobile": "center",
+        "use_content_above": false,
+        "custom_class": "",
+        "animations": "inherit",
+        "enable_bg_zoom_effect": true
+      }
+    },
+    "main": {
+      "type": "page-faqs",
+      "blocks": {
+        "custom-content": {
+          "type": "content",
+          "settings": {
+            "content": "<h2> SHIPPING </h2>"
+          }
+        },
+        "accordion-1": {
+          "type": "accordion",
+          "settings": {
+            "title": "How much is shipping?",
+            "content": "<p>Our shipping fee is a flat rate per order and is $8. We also offer free shipping on all orders over $60. All orders are shipped via Fedex Ground and usually arrive within 1-3 business days. Please allow additional 1-3 business days for order processing. </p>",
+            "open": true
+          }
+        },
+        "accordion-2": {
+          "type": "accordion",
+          "settings": {
+            "title": "What about international shipping?",
+            "content": "<p>Unfortunately, at this moment we do not ship internationally, USA only.</p>",
+            "open": false
+          }
+        },
+        "ec41a390-09a5-4ae3-88af-c00fb847dcb4": {
+          "type": "content",
+          "settings": {
+            "content": "<h3>Payments</h3>"
+          }
+        },
+        "64e7035f-bd90-4452-a9fa-4c7f30e9c43b": {
+          "type": "accordion",
+          "settings": {
+            "title": "Forms of accepted payments",
+            "content": "<p>We accept all major credit cards as well as Paypal. Please login to your Paypal account during checkout. </p>",
+            "open": false
+          }
+        },
+        "4bc83044-1000-44db-bcf7-a6d5534259c4": {
+          "type": "content",
+          "settings": {
+            "content": "<h3>AFTER PLACING AN ORDER</h3>"
+          }
+        },
+        "32f2776e-6e87-4fd8-b20a-755f3fcff7da": {
+          "type": "accordion",
+          "settings": {
+            "title": "Thank you for placing your order with us!",
+            "content": "<p>After placing an order you should receive an e-mail conformation to the e-mail address provided. Please make sure to check your Spam folder as well. In case if no e-mail was received please contact customer support or log in to your account to make sure that the correct address was entered. </p><p>As soon as your is processed and is ready to be shipped you will receive an additional e-mail containing your tracking number. In case if you do not get an e-mail feel free to track it <a href=\"https://www.gotthelook.com/pages/track-your-order\">here.</a></p>",
+            "open": false
+          }
+        },
+        "35756f27-d858-446a-9143-78c45eacfb2c": {
+          "type": "accordion",
+          "settings": {
+            "title": "Where is my order?",
+            "content": "<p>If a week has gone by and you still did not receive your order please first go to<a href=\"https://www.gotthelook.com/pages/track-your-order\">Track My Order</a>page and enter your information for the latest status. If the status is still not shipped, do not worry! As we have 7 store locations sometimes it takes a few extra days to transfer the merchandise to our shipping location. As soon as it arrives at our facility in Wyncote, PA we will immediately ship it to you. </p>",
+            "open": false
+          }
+        },
+        "18f7c6f8-71e6-46a0-b8da-70aaddb09b11": {
+          "type": "content",
+          "settings": {
+            "content": "<h3>REFUNDS, RETURNS, AND EXCHANGES </h3>"
+          }
+        },
+        "8c57ce41-0222-429e-ac7d-6f4093bddd9c": {
+          "type": "accordion",
+          "settings": {
+            "title": "Return process",
+            "content": "<p>To initiate a return, simply log into your GotTheLook account, select the order, and follow the easy steps in our Returns Center. Our team will swiftly process your request and guide you through the hassle-free return process.</p>",
+            "open": false
+          }
+        },
+        "8016b7c4-4d71-4c18-98b3-161f382d9aa3": {
+          "type": "accordion",
+          "settings": {
+            "title": "How long does shipping takes?",
+            "content": "<p>Please allow 1-3 days for order processing and additional 5-8 business days for your order to be delivered.</p>",
+            "open": false
+          }
+        },
+        "539e0bd7-d4c6-4d41-b076-0a377c8c9ad6": {
+          "type": "accordion",
+          "settings": {
+            "title": "How can I track my order?",
+            "content": "<p>Please have your order number and e-mail ready and  <a href=\"http://www.barefeetshoes.com/pages/track-your-order\">click here to track your order in real time.</a></p>",
+            "open": false
+          }
+        },
+        "bb1f1ebe-0d32-4e3a-ae25-092a01d1df50": {
+          "type": "accordion",
+          "settings": {
+            "title": "How can I reach customer support?",
+            "content": "<p>We are available Monday to Friday 10am to 5pm. Please feel free to call us at 215-309-4705 (leave a voicemail if no one answers) <br/>or e-mail us directly: customersupport@barefeetshoes.com. You can also use a form to contact us located <a href=\"http://www.barefeetshoes.com/pages/contact-us\">here.</a></p>",
+            "open": false
+          }
+        },
+        "7398f4e3-4ad8-4f86-a78b-33972e1049c9": {
+          "type": "accordion",
+          "settings": {
+            "title": "What is your return policy?",
+            "content": "<p>We will take unworn (with tags) merchandise back for an exchange or store credit within 30 days from the original purchase.</p>",
+            "open": false
+          }
+        },
+        "1fd1f92b-d345-49d6-8fd3-51aa17098f05": {
+          "type": "accordion",
+          "settings": {
+            "title": "Where do I send my merchandise to be exchanged?",
+            "content": "<p>Please ship an item with the original tags and invoice to Got The Look, 1000 S Easton Rd, STE 108, Wyncote, PA 19095.</p>",
+            "open": false
+          }
+        },
+        "017a7f19-66f5-416d-8d51-4f6f76c934fa": {
+          "type": "accordion",
+          "settings": {
+            "title": "Can discount codes be used more than once?",
+            "content": "<p>All discount codes can only be used once per customer, unless otherwise stated. If you are receiving a message that says the code has already been used, you may not apply that discount to your order. </p>",
+            "open": false
+          }
+        }
+      },
+      "block_order": [
+        "custom-content",
+        "accordion-1",
+        "accordion-2",
+        "ec41a390-09a5-4ae3-88af-c00fb847dcb4",
+        "64e7035f-bd90-4452-a9fa-4c7f30e9c43b",
+        "4bc83044-1000-44db-bcf7-a6d5534259c4",
+        "32f2776e-6e87-4fd8-b20a-755f3fcff7da",
+        "35756f27-d858-446a-9143-78c45eacfb2c",
+        "18f7c6f8-71e6-46a0-b8da-70aaddb09b11",
+        "8c57ce41-0222-429e-ac7d-6f4093bddd9c",
+        "8016b7c4-4d71-4c18-98b3-161f382d9aa3",
+        "539e0bd7-d4c6-4d41-b076-0a377c8c9ad6",
+        "bb1f1ebe-0d32-4e3a-ae25-092a01d1df50",
+        "7398f4e3-4ad8-4f86-a78b-33972e1049c9",
+        "1fd1f92b-d345-49d6-8fd3-51aa17098f05",
+        "017a7f19-66f5-416d-8d51-4f6f76c934fa"
+      ],
+      "custom_css": [
+        "h2 {padding: 0px; margin-bottom: -20px !important;}",
+        ".m-breadcrumb--wrapper {display: none;}"
+      ],
+      "settings": {
+        "container": "container",
+        "menu": ""
+      }
+    }
+  },
+  "order": [
+    "e8a4f537-d1de-474e-a672-a1d72e6976db",
+    "main"
+  ]
+}

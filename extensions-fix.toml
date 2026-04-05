@@ -1,0 +1,8 @@
+[[extensions]]
+name = "Optimize with StyleAI"
+handle = "styleai-product-link"
+type = "admin_link"
+
+  [[extensions.targeting]]
+  target = "admin.product-details.action.link"
+  url = "/?id={id}"

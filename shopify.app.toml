@@ -1,0 +1,15 @@
+# Shopify custom app config
+# Replace client_id with your app's client ID from Shopify admin
+client_id = "YOUR_CLIENT_ID"
+name = "ClaudeCode"
+application_url = "https://localhost"
+embedded = false
+
+[access_scopes]
+scopes = "read_products,write_products,read_themes,write_themes"
+
+[auth]
+redirect_urls = ["https://localhost/callback"]
+
+[webhooks]
+api_version = "2024-01"

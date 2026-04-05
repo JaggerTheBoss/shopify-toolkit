@@ -1,0 +1,39 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "annoucement": {
+      "disabled": false,
+      "settings": {
+        "message": "ENJOY EXCLUSIVE DISCOUNTS: SAVE 20% ON ORDERS OVER $60.00 NOW     \n              COUPON CODE:  LOVE20",
+        "message_link": "https://gotthelook.com/discount/FEB20OFF",
+        "show_announcement": false
+      },
+      "blocks": {}
+    },
+    "header": {
+      "settings": {},
+      "blocks": {
+        "e144333d-4cd0-4bb1-bdaf-8bb5cd082d4b": {
+          "disabled": false,
+          "settings": {}
+        },
+        "ed8dae13-1301-488f-abed-0ed65c9e84e8": {
+          "disabled": true,
+          "settings": {}
+        }
+      }
+    }
+  },
+  "context": {
+    "market": "us"
+  },
+  "parent": "header-group.json"
+}

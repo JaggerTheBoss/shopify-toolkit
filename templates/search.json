@@ -1,0 +1,35 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "page-search",
+      "disabled": true,
+      "settings": {}
+    },
+    "f7007a8e-5a02-4b14-9823-aa97cc5a66bd": {
+      "type": "apps",
+      "blocks": {
+        "63d1c8dd-93f1-44f3-807b-a49aa41c7c36": {
+          "type": "shopify://apps/boost-ai-search-filter/blocks/filter-product-list-ssr/7fc998ae-a150-4367-bab8-505d8a4503f7",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "63d1c8dd-93f1-44f3-807b-a49aa41c7c36"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "f7007a8e-5a02-4b14-9823-aa97cc5a66bd"
+  ]
+}
